@@ -1,0 +1,381 @@
+[
+  {
+    "id": "q001",
+    "category": "numeric",
+    "question": "What is the maximum age limit for RRB Junior Engineer candidates?",
+    "expected_answer": "The maximum age limit is 33 years as on 01.01.2026.",
+    "relevant_chunks": [
+      "doc_rrb_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q002",
+    "category": "numeric",
+    "question": "What is the minimum age limit to apply for RRB JE?",
+    "expected_answer": "The minimum age requirement is 18 years.",
+    "relevant_chunks": [
+      "doc_rrb_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q003",
+    "category": "eligibility",
+    "question": "What is the upper age relaxation for OBC-NCL candidates in RRB JE?",
+    "expected_answer": "The upper age relaxation for OBC-NCL is 3 years.",
+    "relevant_chunks": [
+      "doc_rrb_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q004",
+    "category": "fee",
+    "question": "What is the application fee for General candidates applying for RRB JE?",
+    "expected_answer": "The fee for General candidates is Rs. 500.",
+    "relevant_chunks": [
+      "doc_rrb_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q005",
+    "category": "date",
+    "question": "What is the closing date for RRB JE online applications?",
+    "expected_answer": "Closing date for online application submission is 30.09.2026.",
+    "relevant_chunks": [
+      "doc_rrb_p1_c0"
+    ],
+    "relevant_pages": [
+      1
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q006",
+    "category": "exact_match",
+    "question": "What is the starting basic pay for RRB Junior Engineer Level-6?",
+    "expected_answer": "Starting basic pay is Rs. 35,400 per month.",
+    "relevant_chunks": [
+      "doc_rrb_p4_c3"
+    ],
+    "relevant_pages": [
+      4
+    ],
+    "document": "RRB_JE_Official_Notification_2026.pdf"
+  },
+  {
+    "id": "q007",
+    "category": "numeric",
+    "question": "What is the maximum age limit for SSC CGL 2026?",
+    "expected_answer": "The maximum age limit is 32 years.",
+    "relevant_chunks": [
+      "doc_ssc_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "SSC_CGL_Recruitment_Notice_2026.pdf"
+  },
+  {
+    "id": "q008",
+    "category": "fee",
+    "question": "What is the application fee for General candidates in SSC CGL?",
+    "expected_answer": "The fee is Rs. 100 for General/OBC male candidates.",
+    "relevant_chunks": [
+      "doc_ssc_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "SSC_CGL_Recruitment_Notice_2026.pdf"
+  },
+  {
+    "id": "q009",
+    "category": "eligibility",
+    "question": "What is the minimum educational qualification required for SSC CGL?",
+    "expected_answer": "Bachelor's Degree in any discipline from a recognized University.",
+    "relevant_chunks": [
+      "doc_ssc_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "SSC_CGL_Recruitment_Notice_2026.pdf"
+  },
+  {
+    "id": "q010",
+    "category": "numeric",
+    "question": "How many total advertised vacancies are available in SSC CGL 2026?",
+    "expected_answer": "Total 14,000 Group B and Group C posts.",
+    "relevant_chunks": [
+      "doc_ssc_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "SSC_CGL_Recruitment_Notice_2026.pdf"
+  },
+  {
+    "id": "q011",
+    "category": "date",
+    "question": "When is the Tier-I Computer Based Exam scheduled for SSC CGL?",
+    "expected_answer": "Tier-I Exam is scheduled in September 2026.",
+    "relevant_chunks": [
+      "doc_ssc_p1_c0"
+    ],
+    "relevant_pages": [
+      1
+    ],
+    "document": "SSC_CGL_Recruitment_Notice_2026.pdf"
+  },
+  {
+    "id": "q012",
+    "category": "numeric",
+    "question": "What is the maximum age limit for IBPS PO Probationary Officers?",
+    "expected_answer": "The maximum age limit is 30 years.",
+    "relevant_chunks": [
+      "doc_ibps_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q013",
+    "category": "numeric",
+    "question": "What is the minimum age limit to apply for IBPS PO?",
+    "expected_answer": "The minimum age limit is 20 years.",
+    "relevant_chunks": [
+      "doc_ibps_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q014",
+    "category": "fee",
+    "question": "What is the application fee for General candidates in IBPS PO?",
+    "expected_answer": "The fee is Rs. 850 inclusive of GST.",
+    "relevant_chunks": [
+      "doc_ibps_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q015",
+    "category": "fee",
+    "question": "What is the intimation fee for SC/ST/PWBD candidates in IBPS PO?",
+    "expected_answer": "The fee is Rs. 175 inclusive of GST.",
+    "relevant_chunks": [
+      "doc_ibps_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q016",
+    "category": "exact_match",
+    "question": "What is the basic pay scale for IBPS PO Probationary Officer?",
+    "expected_answer": "Basic pay of Rs. 36,000 per month.",
+    "relevant_chunks": [
+      "doc_ibps_p4_c3"
+    ],
+    "relevant_pages": [
+      4
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q017",
+    "category": "numeric",
+    "question": "What is the maximum number of attempts allowed for General category in UPSC Civil Services?",
+    "expected_answer": "General category candidates are allowed 6 attempts.",
+    "relevant_chunks": [
+      "doc_upsc_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "UPSC_Civil_Services_Notice_2026.pdf"
+  },
+  {
+    "id": "q018",
+    "category": "numeric",
+    "question": "How many attempts are allowed for OBC candidates in UPSC Civil Services?",
+    "expected_answer": "OBC candidates are allowed 9 attempts.",
+    "relevant_chunks": [
+      "doc_upsc_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "UPSC_Civil_Services_Notice_2026.pdf"
+  },
+  {
+    "id": "q019",
+    "category": "date",
+    "question": "When is the Preliminary Examination scheduled for UPSC Civil Services 2026?",
+    "expected_answer": "Preliminary Exam Date is 24.05.2026.",
+    "relevant_chunks": [
+      "doc_upsc_p1_c0"
+    ],
+    "relevant_pages": [
+      1
+    ],
+    "document": "UPSC_Civil_Services_Notice_2026.pdf"
+  },
+  {
+    "id": "q020",
+    "category": "fee",
+    "question": "What is the application fee for UPSC Civil Services Preliminary Exam?",
+    "expected_answer": "Application fee is Rs. 100 for candidates.",
+    "relevant_chunks": [
+      "doc_upsc_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "UPSC_Civil_Services_Notice_2026.pdf"
+  },
+  {
+    "id": "q021",
+    "category": "numeric",
+    "question": "What is the maximum age limit for General candidates in ISRO Scientist recruitment?",
+    "expected_answer": "Maximum age limit is 28 years.",
+    "relevant_chunks": [
+      "doc_isro_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q022",
+    "category": "eligibility",
+    "question": "What is the minimum aggregate percentage required for ISRO Scientist/Engineer?",
+    "expected_answer": "Minimum first class with aggregate 65% marks or CGPA 6.84/10.",
+    "relevant_chunks": [
+      "doc_isro_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q023",
+    "category": "exact_match",
+    "question": "What is the pay level and starting basic pay for ISRO Scientist 'SC'?",
+    "expected_answer": "Level-10 of Pay Matrix with starting basic pay of Rs. 56,100 per month.",
+    "relevant_chunks": [
+      "doc_isro_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q024",
+    "category": "fee",
+    "question": "What is the application fee for ISRO Scientist recruitment?",
+    "expected_answer": "Application fee is Rs. 250 for all candidates.",
+    "relevant_chunks": [
+      "doc_isro_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q025",
+    "category": "cross_document",
+    "question": "Which exam has a maximum age limit of 28 years for General category?",
+    "expected_answer": "ISRO Scientist/Engineer recruitment has a maximum age limit of 28 years.",
+    "relevant_chunks": [
+      "doc_isro_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q026",
+    "category": "cross_document",
+    "question": "Compare the application fee for General candidates between IBPS PO and SSC CGL.",
+    "expected_answer": "IBPS PO application fee is Rs. 850, whereas SSC CGL application fee is Rs. 100.",
+    "relevant_chunks": [
+      "doc_ibps_p3_c2",
+      "doc_ssc_p3_c2"
+    ],
+    "relevant_pages": [
+      3
+    ],
+    "document": "Banking_IBPS_PO_Notification_2026.pdf"
+  },
+  {
+    "id": "q027",
+    "category": "cross_document",
+    "question": "Which exam recruitment has a starting basic pay of Rs. 56,100 per month?",
+    "expected_answer": "ISRO Scientist/Engineer Level-10 post has a starting basic pay of Rs. 56,100.",
+    "relevant_chunks": [
+      "doc_isro_p2_c1"
+    ],
+    "relevant_pages": [
+      2
+    ],
+    "document": "ISRO_Scientist_Recruitment_2026.pdf"
+  },
+  {
+    "id": "q028",
+    "category": "ungrounded",
+    "question": "What is the physical endurance test requirement for Indian Air Force Commercial Pilot?",
+    "expected_answer": "I could not find sufficient information in the uploaded documents.",
+    "relevant_chunks": [],
+    "relevant_pages": [],
+    "document": "None"
+  },
+  {
+    "id": "q029",
+    "category": "ungrounded",
+    "question": "What is the salary structure for NASA Space Shuttle Commander?",
+    "expected_answer": "I could not find sufficient information in the uploaded documents.",
+    "relevant_chunks": [],
+    "relevant_pages": [],
+    "document": "None"
+  },
+  {
+    "id": "q030",
+    "category": "ungrounded",
+    "question": "What is the height requirement for Merchant Navy Officer?",
+    "expected_answer": "I could not find sufficient information in the uploaded documents.",
+    "relevant_chunks": [],
+    "relevant_pages": [],
+    "document": "None"
+  }
+]
