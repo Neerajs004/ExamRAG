@@ -85,7 +85,7 @@ Ensure **Docker Desktop** is running, then clone and launch:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/ExamRAG.git
+git clone https://github.com/Neerajs004/ExamRAG.git
 cd ExamRAG
 
 # Build and start all services
